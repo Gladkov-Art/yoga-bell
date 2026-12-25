@@ -1,4 +1,5 @@
 import {play, silence} from '../sounds.js';
+import {presets, readPlan} from './presets.js';
 import {phaseAt} from './phase.js';
 
 const byId = id => document.getElementById(id);
@@ -10,7 +11,6 @@ const audio = byId('audio');
 const hold = byId('hold');
 const rest = byId('rest');
 const sets = byId('sets');
-const presets = {stretch: [30, 5], yin: [180, 10]};
 let state = 'ready';
 let config;
 let startedAt;
@@ -161,7 +161,7 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 for (let n = 1; n <= 99; n++) sets.add(new Option(String(n), String(n)));
-const params = new URLSearchParams(location.search);
-if (params.get('sets') === '2') sets.value = '2';
-applyPreset(params.get('preset') === 'yin' ? 'yin' : 'stretch');
+const plan = readPlan(new URLSearchParams(location.search));
+sets.value = String(plan.sets);
+applyPreset(plan.preset);
 action.disabled = false;

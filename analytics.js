@@ -1,6 +1,7 @@
 // Публичные настройки подставляются в копию сайта при публикации.
 const token = 'phc_vrvt8bojmBroiKzFfQjcvuVRH6XSfj4HRzLHbCByaYse';
 const host = 'https://us.i.posthog.com';
+const pages = {'/': 'home', '/timer/': 'timer', '/yin-yoga-timer/': 'yin'};
 const consentKey = 'yb.analytics';
 const visitKey = 'yb.visit';
 const lifetime = 30 * 60 * 1000;
@@ -39,7 +40,7 @@ function visit(page) {
 function track(event, extra = {}) {
   try {
     if (localStorage.getItem(consentKey) !== 'yes') return;
-    const page = location.pathname === '/' ? 'home' : 'timer';
+    const page = pages[location.pathname];
     const current = visit(page);
     const payload = {
       api_key: token, event, distinct_id: current.id, timestamp: new Date(current.last).toISOString(),
@@ -60,7 +61,7 @@ function track(event, extra = {}) {
 }
 
 function setup() {
-  if (location.origin !== 'https://yogabell.app' || !['/', '/timer/'].includes(location.pathname)
+  if (location.origin !== 'https://yogabell.app' || !pages[location.pathname]
       || !token.startsWith('phc_') || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   const panel = document.querySelector('#analytics');
   const settings = document.querySelector('#analytics-settings');

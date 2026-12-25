@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yin Yoga Timer With a Gentle Bell | Yoga Bell</title>
+  <meta name="description" content="Plan a yin yoga session with 3- or 5-minute holds and 10 seconds between poses. Hear the bell, see your total time, and open the free timer.">
+  <link rel="canonical" href="https://yogabell.app/yin-yoga-timer/">
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../product.css">
+  <link rel="stylesheet" href="yin.css">
+  <script type="module" src="yin.js"></script>
+  <script type="module" src="../analytics.js"></script>
+</head>
+<body>
+<div class="landscape">
+  <header class="wrap bar">
+    <a class="brand" href="../"><img src="../icon.svg" width="40" height="40" alt="">Yoga Bell</a>
+    <nav aria-label="Main">
+      <a class="wide" href="../timer/">Online timer</a>
+      <a href="../#support">Support</a>
+      <a href="../ru/" lang="ru" aria-label="Поддержка на русском">RU</a>
+    </nav>
+  </header>
+  <aside class="wrap consent" id="analytics" aria-label="Optional site analytics" hidden>
+    <p>Allow PostHog to count page views, timer starts, and App Store clicks? <a href="../privacy/#website">Details</a></p>
+    <div>
+      <button type="button" data-choice="no">Decline</button>
+      <button type="button" data-choice="yes">Allow</button>
+    </div>
+  </aside>
+  <main>
+    <div class="wrap practice">
+      <div>
+        <p class="eyebrow">Yoga Bell · Online</p>
+        <h1>Yin yoga <em>timer</em></h1>
+        <p class="intro">Stay in your pose until the bell. Take 10 seconds to move, then listen for a click as the next hold begins.</p>
+        <button type="button" class="listen" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-10v6"/></svg>
+          Hear the bell
+        </button>
+        <p id="sound-error" role="status"></p>
+      </div>
+      <form action="../timer/" method="get" aria-label="Plan your session">
+        <fieldset>
+          <legend>Time in each pose</legend>
+          <div class="options">
+            <label><input type="radio" name="preset" value="yin" checked>3 minutes</label>
+            <label><input type="radio" name="preset" value="yin5">5 minutes</label>
+          </div>
+        </fieldset>
+        <div class="line">
+          <label for="sets">Number of holds</label>
+          <select id="sets" name="sets">
+            <option>2</option><option selected>4</option><option>6</option><option>8</option><option>10</option>
+          </select>
+        </div>
+        <p>Each side counts as one hold.</p>
+        <div class="line total" hidden>
+          <span>Total time</span>
+          <output for="sets" aria-live="polite"></output>
+        </div>
+        <button class="button" type="submit">Open timer →</button>
+        <p>You’ll press Start when you’re ready.</p>
+      </form>
+    </div>
+  </main>
+</div>
+<section class="wrap story" aria-labelledby="example">
+  <div>
+    <p class="eyebrow">Four holds · Three transitions</p>
+    <h2 id="example">A 12-minute,<br><em>30-second practice.</em></h2>
+  </div>
+  <div>
+    <p>Choose two poses you like to do on both sides. Hold the first pose for 3 minutes on the left and 3 on the right. Repeat with the second pose.</p>
+    <p>Three 10-second transitions add 30 seconds. After the fourth hold, a final chime ends the session. There’s no extra break.</p>
+    <p><a href="../timer/?preset=yin&amp;sets=4">Open this 12:30 session</a> or <a href="../timer/?preset=yin5&amp;sets=4">try 5-minute holds for 20:30</a>.</p>
+  </div>
+</section>
+<section class="app" aria-labelledby="locked">
+  <div class="wrap">
+    <h2 id="locked">Want to close your eyes?</h2>
+    <p>Keep this tab visible and your screen unlocked to hear cues in the browser. The iPhone app plays the bell over your music with the screen locked. Apple Watch can tap your wrist.</p>
+    <a class="button" data-store="yin" href="https://apps.apple.com/us/app/yoga-bell-yin-stretch-timer/id6840667665?pt=122583430&amp;ct=seo_site&amp;mt=8">Get Yoga Bell on the App Store ↗</a>
+    <p class="platforms">iOS 27, iPadOS 27, or watchOS 10 and later</p>
+  </div>
+</section>
+<section class="wrap support" aria-labelledby="questions">
+  <h2 id="questions">Timing your practice</h2>
+  <details>
+    <summary>Can I take more time between poses?</summary>
+    <p>Yes. Open the timer and change Switch to any value from 0 to 30 seconds before you start. Use Pause if you need longer during the session.</p>
+  </details>
+  <details>
+    <summary>Can I hold a pose for a different length of time?</summary>
+    <p>Use the Hold field to set a duration in seconds, up to 600. For example, enter 240 for four minutes. All holds in the session use the same length.</p>
+  </details>
+  <details>
+    <summary>Can I practice without counting poses?</summary>
+    <p>Open the <a href="../timer/?preset=yin">repeating 3-minute timer</a> and leave Sets on “Until reset.” Tap Reset when you’re done.</p>
+  </details>
+</section>
+<footer class="wrap">
+  <span>© 2026 Artem Gladkov</span>
+  <a href="../">Yoga Bell</a>
+  <a href="../timer/">Online timer</a>
+  <a href="../privacy/">Privacy Policy</a>
+  <a href="../ru/" lang="ru">По-русски</a>
+  <button type="button" id="analytics-settings" hidden>Analytics choices</button>
+</footer>
+</body>
+</html>

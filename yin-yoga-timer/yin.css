@@ -1,0 +1,47 @@
+.practice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(350px, 430px);
+  align-items: center;
+  gap: 5vw;
+  padding-block: 64px 108px;
+}
+.practice h1 { font-size: clamp(4rem, 6.2vw, 6rem); text-wrap: balance }
+.practice .intro { max-width: 22em; margin-bottom: 12px }
+.practice .listen { min-height: 44px; margin: 0 }
+.practice .listen svg { width: 1.4em; stroke: currentColor; stroke-width: 2; stroke-linecap: round }
+.practice form {
+  padding: clamp(20px, 2.5vw, 36px);
+  border-radius: 28px;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 16px 54px #18342a26;
+}
+fieldset { min-width: 0; border: 0; padding: 0; margin: 0 0 24px }
+legend, label, .total span { padding: 0; font-weight: 600 }
+.options, .line { display: flex; gap: 10px; align-items: center; justify-content: space-between }
+.options { margin-top: 12px }
+.options label {
+  flex: 1; display: flex; gap: .45em; align-items: center; justify-content: center; cursor: pointer;
+  min-height: 56px; padding: 6px; border: 1px solid #879d92; border-radius: 12px; text-align: center;
+}
+.options input { width: 18px; height: 18px; flex-shrink: 0; margin: 0; accent-color: var(--green) }
+.options label:has(:checked) { background: #e4f2e6; border-color: var(--green); box-shadow: 0 0 0 1px var(--green) }
+select { min-width: 5em; height: 44px; padding-inline: 12px; color: var(--ink); background: white; border: 1px solid #879d92; border-radius: 12px }
+form p { color: var(--body); font-size: .9rem; margin-top: 6px }
+.total { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 18px; flex-wrap: wrap }
+output { color: var(--green); font: 1.75rem var(--serif); letter-spacing: -.03em }
+form .button { width: 100%; margin-top: 24px }
+form .button + p { text-align: center; margin-top: 12px }
+@media (max-width: 760px) {
+  .practice { display: block; max-width: 460px; padding-block: 22px 52px }
+  .practice > div { text-align: center; margin-bottom: 22px }
+  .practice h1 { font-size: min(13.5vw, 3.8rem) }
+  .practice .intro { margin-block: 16px 4px }
+  .practice .listen { margin-inline: auto }
+  .options, .line { flex-wrap: wrap }
+  .options label { min-width: min(100%, 7em) }
+}
+@media (max-width: 380px) {
+  .practice form { padding-inline: 14px }
+  .options { font-size: .9rem }
+}
