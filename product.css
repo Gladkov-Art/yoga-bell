@@ -1,0 +1,140 @@
+:root {
+  --ink: #103c32;
+  --green: #13644f;
+  --body: #384f48;
+  --paper: #fffdf7;
+  --line: #dce1d7;
+  --serif: Georgia, "Times New Roman", serif;
+  font: 100%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--body);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body, h1, h2, p { margin: 0 }
+[hidden], #sound-error:empty { display: none !important }
+a, button { color: var(--green); text-underline-offset: .22em; touch-action: manipulation }
+button, input, select { font: inherit }
+button, summary { cursor: pointer }
+:focus-visible { outline: 3px solid #006cb4; outline-offset: 4px }
+.wrap { width: min(84%, 1180px); margin-inline: auto }
+.landscape {
+  background: linear-gradient(180deg,#fffaf0ed,transparent 42%),
+    linear-gradient(90deg,#fffcf4f2,#fffbefb8 32%,transparent 62%),
+    url(lake.webp) 80% bottom / cover;
+}
+.bar, .brand, nav, .actions, .button, .listen, footer {
+  display: flex;
+  align-items: center;
+}
+.bar { flex-wrap: wrap; justify-content: space-between; padding-block: 26px; gap: 12px }
+.bar a, .button { color: var(--ink); text-decoration: none }
+.brand { gap: .45em; font-weight: 650; font-size: 1.55rem; letter-spacing: -.045em }
+nav { flex-wrap: wrap; gap: clamp(20px,3vw,48px); font-size: .96rem; font-weight: 550 }
+nav a, footer a { padding-block: 10px }
+nav a:hover { text-decoration: underline }
+nav a:last-child { padding-left: 1.5em; border-left: 1px solid #173b2f36; font-size: .85rem }
+.hero { display: grid; grid-template-columns: 55% 45%; align-items: center; padding: 48px 0 84px }
+.eyebrow {
+  display: flex; align-items: center; gap: 13px;
+  color: var(--green); font-size: .78rem; font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase; margin-bottom: 22px;
+}
+.eyebrow::before { content: ""; width: 35px; border-top: 2px solid }
+h1, h2 { color: var(--ink); font: 400 clamp(2.4rem,4vw,3.8rem)/1.07 var(--serif); letter-spacing: -.045em }
+h1 { font-size: clamp(4rem,6.65vw,6.05rem); line-height: 1.015 }
+em { color: var(--green) }
+.intro { max-width: 24em; font-size: clamp(1.1rem,1.42vw,1.32rem); margin-block: 26px 32px; text-wrap: pretty }
+.actions { gap: 14px; flex-wrap: wrap }
+.button {
+  display: inline-flex; gap: .65em; justify-content: center;
+  font-weight: 600; padding: 12px 24px; min-height: 56px;
+  border: 1.4px solid transparent; border-radius: 15px;
+  color: white; background: var(--ink);
+}
+.button:hover { background: #186550 }
+.outline { color: var(--ink); border-color: currentColor; background: #fffdf578 }
+.outline:hover { background: #fffdf7 }
+.button svg, .steps svg { width: 1.2em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round }
+.store { background: #101513; padding: 6px 19px; gap: 7px; border-radius: 13px }
+.store svg { width: 28px }
+.store span { font-size: .7rem; font-weight: 500; text-align: left; line-height: 1.05 }
+.store strong { display: block; font-size: 1.43rem; font-weight: 550; letter-spacing: -.03em }
+.platforms { font-size: .9rem; margin-top: 17px }
+.cycle { background: #f5f6ed; border-block: 1px solid #e8ebde }
+.steps { display: grid; grid-template-columns: repeat(3,1fr); padding-block: 44px }
+.steps > div { display: flex; align-items: center; gap: clamp(12px,1.35vw,22px); justify-content: center }
+.steps > div + div { border-left: 1px solid #d5dacd }
+.steps h2 { font: 600 clamp(1rem,1.35vw,1.2rem)/1.4 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -.025em }
+.steps > div > svg { width: clamp(44px,4.4vw,64px); padding: 3.6%; border-radius: 50%; color: var(--green); background: #dfece0 }
+.steps > div:nth-child(2) > svg { background: #f8e6cc; color: #93531c }
+.steps p, .listen { font-size: .97rem; margin-top: 4px }
+.listen { background: none; border: 0; gap: 7px; font-weight: 600; padding: 8px 0; margin: -4px 0 -8px }
+.listen:hover { text-decoration: underline }
+.story { display: grid; grid-template-columns: 1fr 1fr; gap: 4vw; align-items: center; padding-block: 100px }
+.story p:not(.eyebrow), .app p:not(.platforms), .support > p { font-size: 1.13rem; margin-block: 1em }
+.app { text-align: center; padding-block: 76px; background: var(--ink); color: #e9f4ed }
+.app h2 { color: var(--paper) }
+.app p:not(.platforms) { max-width: 55ch; margin-inline: auto }
+.app .button { margin-top: 10px; background: var(--paper); color: var(--ink) }
+.app .button:hover { background: #dfece0 }
+.support { max-width: 780px; padding-block: 80px }
+details { border-bottom: 1px solid var(--line); padding-block: 6px }
+summary { font-size: 1.1rem; color: var(--ink); font-weight: 600; padding-block: 12px }
+details p { padding-bottom: 16px }
+footer { border-top: 1px solid var(--line); padding-block: 26px; gap: 8px 24px; font-size: .9rem; flex-wrap: wrap }
+footer span { margin-right: auto }
+@media (max-width: 1080px) {
+  .wrap { width: 90% }
+  .hero { padding-block: 34px 62px }
+  .steps > div > svg { padding: 8px }
+  .steps p, .listen { font-size: .85rem }
+}
+@media (max-width: 860px) {
+  .steps { display: flex; flex-direction: column; align-items: center; gap: 24px; padding-block: 32px }
+  .steps > div { width: min(100%,290px); justify-content: flex-start; gap: 18px }
+  .steps > div + div { border: none }
+  .steps > div > svg { width: 54px; padding: 12px }
+  .steps h2 { font-size: 1.12rem }
+}
+@media (min-width: 761px) and (max-width: 1200px) {
+  .landscape { background-position: center, center, 61% bottom }
+  .hero h1 { font-size: 7vw }
+  .actions .button { padding-inline: 14px }
+}
+@media (max-width: 760px) {
+  .wide { display: none }
+  .landscape {
+    background: linear-gradient(#fff9ec 0%, #fff8eb 45%, transparent 72%),
+      url(lake.webp) 79% bottom / auto 55% no-repeat;
+  }
+  .bar { padding-block: 16px }
+  .brand { font-size: 1.28rem }
+  .brand img { width: 34px; height: 34px }
+  nav { gap: 15px; font-size: .9rem }
+  nav a:last-child { padding-left: 15px }
+  .hero { display: block; padding-block: 26px 36px; text-align: center }
+  .eyebrow, .actions { justify-content: center }
+  .eyebrow { font-size: .68rem; margin-bottom: 14px }
+  .eyebrow::before { display: none }
+  h1 { font-size: clamp(2.82rem,13vw,4rem) }
+  .intro { font-size: 1.05rem; margin: 18px auto 22px; text-wrap: balance }
+  .actions { gap: 10px }
+  .actions .button { padding-inline: 12px; min-height: 50px; border-radius: 12px; font-size: .92rem; gap: 6px }
+  .store svg { width: 24px }
+  .store strong { font-size: 1.22rem }
+  .store span { font-size: .62rem }
+  .platforms { font-size: .8rem; margin-top: 12px }
+  .story { display: block; text-align: center; padding-block: 52px 36px }
+  .support, .app { padding-block: 52px }
+  footer span { width: 100% }
+}
+@media (max-width: 360px) {
+  .actions .button { padding-inline: 8px; font-size: .85rem }
+  .store svg { width: 21px }
+  .store strong { font-size: 1.08rem }
+}
+@media (max-width: 470px) {
+  .wrap { overflow-wrap: anywhere }
+  .hero h1 { font-size: min(13.5vw, 4rem) }
+  .steps > div > svg { flex: none }
+}

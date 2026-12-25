@@ -1,5 +1,5 @@
 # Yoga Bell
 
-Support page and privacy policy of the Yoga Bell app: https://gladkov.io/yoga-bell/
+[Yoga Bell](https://yogabell.app/) · [Онлайн-таймер](https://yogabell.app/timer/) · [Поддержка](https://yogabell.app/ru/)
 
-Questions and bug reports — support@gladkov.io.
+Вопросы и сообщения об ошибках — support@gladkov.io.

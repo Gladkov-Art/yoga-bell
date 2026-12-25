@@ -1,0 +1,81 @@
+main.wrap { max-width: 930px; padding: 18px 0 52px }
+h1 { margin-bottom: 32px; text-align: center; font-size: clamp(2rem,4vw,3.8rem) }
+form {
+  display: grid; grid-template-columns: 1.12fr 1fr;
+  padding: clamp(22px,3.5vw,52px); gap: 5%;
+  background: #fffef9fa; border: 1px solid #fff; border-radius: 32px;
+  box-shadow: 0 16px 54px #473c201a;
+  color: var(--ink);
+  --phase: #18734e;
+  --track: #e2eee3;
+}
+form[data-phase="Switch"] { --phase: #2065a0; --track: #e0efff }
+form[data-phase="Paused"] { --phase: #546465; --track: #e0e6e5 }
+.clock { align-self: center; scroll-margin-block: 12px }
+#announcement { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+.face {
+  width: min(100%, 325px); aspect-ratio: 1; position: relative; margin-inline: auto;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-variant-numeric: tabular-nums; container-type: inline-size;
+}
+.face svg { position: absolute; inset: 0; width: 100%; transform: rotate(-90deg) }
+circle { stroke: var(--track); stroke-width: 8; fill: none }
+#progress { stroke: var(--phase); stroke-linecap: round; stroke-dasharray: 1 }
+#phase { font-weight: 650; color: var(--phase); font-size: max(1rem, 6.7cqw) }
+#time { font-weight: 600; font-size: 24cqw; line-height: 1.22; letter-spacing: -.05em; margin-right: .05em }
+#count { font-size: max(.92rem, 5cqw); color: var(--body) }
+.controls { display: flex; gap: 12px; margin: 30px auto 0; max-width: 335px }
+.controls button { flex: 1; padding-inline: 8px; font-size: 1.1rem }
+#action { flex: 1.6 }
+button:disabled, fieldset:disabled { cursor: default; opacity: .63 }
+fieldset button:disabled { opacity: 1 }
+fieldset { padding: 0; margin: 0; min-width: 0; border: 0 }
+legend { font-size: 1.2rem; font-weight: 600; margin-bottom: 14px; padding: 0 }
+.presets { display: flex; gap: 10px; margin-bottom: 17px }
+.presets button, .row button, .row input, select {
+  border-radius: 12px; border: 1px solid #879d92; color: var(--ink); background: transparent;
+  min-height: 44px; font-weight: 550;
+}
+.presets button { flex: 1; padding: 10px 6px }
+.presets span, small { display: block; font-size: .85rem; font-weight: 400; color: var(--body) }
+.presets [aria-pressed=true] { border-color: var(--green); box-shadow: 0 0 0 1px var(--green); background: #e4f2e6 }
+fieldset button:enabled:hover { background: #d3ecde }
+.row, .sound, .sound label { display: flex; align-items: center; gap: 8px }
+.row, .sound { border-bottom: 1px solid var(--line); padding-block: 10px }
+.row label, .sound label { margin-right: auto; line-height: 1.3; font-weight: 550 }
+.row input { width: 70px; text-align: center; appearance: textfield }
+.row input::-webkit-inner-spin-button { appearance: none }
+.row button { width: 44px; background: #edf2eb; font-size: 1.3rem; border: 0 }
+.row button:disabled { color: #677772 }
+.row select { width: 174px; height: 44px; padding: 0 12px }
+.sound { border-bottom: 0; padding-block: 5px }
+.sound input { width: 21px; height: 21px; margin: 0; accent-color: var(--green) }
+.sound label, .sound button { min-height: 44px; margin-block: 0 }
+#hint, #sound-error { font-size: .875rem; color: var(--body) }
+.notice { width: fit-content; margin: 20px auto 0; text-align: center; padding: 10px 20px; font-size: .93rem; border-radius: 14px; background: #fffdf7f5 }
+.tips { max-width: 680px; padding: 24px 0 60px }
+.tips h2 { font-size: 2rem; margin-block: 32px 18px }
+.tips p { margin-bottom: 14px; font-size: 1.06rem }
+@media (max-width: 760px) {
+  main.wrap { max-width: 470px; padding: 0 0 30px }
+  h1 { margin-bottom: 18px }
+  form { display: block; padding: 20px 5% 14px; border-radius: 22px }
+  .face { width: min(88%, 28svh, 255px); min-width: min(100%, 174px) }
+  .controls { margin-top: 16px }
+  .controls button { min-height: 48px; padding-block: 8px }
+  .settings { margin-top: 18px }
+  legend { position: absolute; clip-path: inset(50%) }
+  .presets { margin-bottom: 6px }
+  .presets button { font-size: .96rem; padding: 6px 2px }
+  .row { padding-block: 6px; gap: 5px }
+  .row input { width: 58px }
+  .row select { width: 156px }
+  .notice { margin-top: 12px; padding-inline: 10px }
+}
+@media (max-width: 470px) {
+  .row, .sound { flex-wrap: wrap }
+  .row label { overflow-wrap: normal }
+  .row input, .row select { font-size: min(1.05rem, 5.2vw) }
+  .controls button { overflow-wrap: normal }
+  #phase, #count { font-size: clamp(16px, 1rem, 8cqw) }
+}

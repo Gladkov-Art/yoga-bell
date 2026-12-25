@@ -1,74 +1,164 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Yoga Bell — Support</title>
-  <meta name="description" content="Yoga Bell is an interval timer for yoga holds and stretching on iPhone, iPad and Apple Watch.">
+  <title>Yoga &amp; Stretch Timer for iPhone and Apple Watch | Yoga Bell</title>
+  <meta name="description" content="Stretch to your own music with a gentle bell for each side. Set repeating holds and breaks on iPhone, iPad, or Apple Watch, or try the free online timer.">
+  <link rel="canonical" href="https://yogabell.app/">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+  <link rel="stylesheet" href="devices.css">
+  <link rel="preload" href="lake.webp" as="image">
+  <script type="module" src="sounds.js"></script>
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.svg" alt="">
-    <div>
-      <h1>Yoga Bell</h1>
-      <p>Pose &amp; hold timer for iPhone, iPad and Apple Watch</p>
-    </div>
+<div class="landscape">
+  <header class="wrap bar">
+    <a class="brand" href="./"><img src="icon.svg" width="40" height="40" alt="">Yoga Bell</a>
+    <nav aria-label="Main">
+      <a class="wide" href="#how">How it works</a>
+      <a class="wide" href="timer/">Online timer</a>
+      <a href="#support">Support</a>
+      <a href="ru/" lang="ru" aria-label="Поддержка на русском">RU</a>
+    </nav>
   </header>
-  <nav>
-    <a href="privacy/">Privacy Policy</a>
-    <a href="ru/">По-русски</a>
-  </nav>
-
-  <p>Hold the pose without looking at the clock. Yoga Bell rings when it's time to switch sides, gives you a few seconds
-    to change position and starts the next hold by itself. It works with the screen locked and over your music.</p>
-
-  <h2>Contact</h2>
-  <div class="card">
-    <p>Found a bug or have an idea? Email us at <a href="mailto:support@gladkov.io">support@gladkov.io</a>.
-      Please mention your device, iOS or watchOS version and the app version
-      (Settings → General → iPhone Storage → Yoga Bell).</p>
+  <main>
+    <section class="wrap hero" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow">Yoga &amp; stretch timer</p>
+        <h1 id="headline">Stretch to your<br><em>own rhythm.</em></h1>
+        <p class="intro">Keep your music playing. Yoga Bell rings when it’s time to switch sides, then starts the next hold for you.</p>
+        <div class="actions">
+          <a class="button store" href="https://apps.apple.com/us/app/yoga-bell-yin-stretch-timer/id6840667665">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.2 12.6c0-2.1 1-3.6 2.9-4.8-1-1.4-2.6-2.2-4.4-2.3-1.8-.2-3.6 1.1-4.5 1.1S8.8 5.5 7.3 5.5c-3 0-5.7 2.5-5.7 6.7 0 4.1 3.2 10.8 6.1 10.8 1.2 0 2.1-.9 3.8-.9s2.4.9 3.9.9c2.4 0 4.6-4 5.4-6.1a4.8 4.8 0 0 1-3.6-4.3ZM15.7.5c-2.6.1-5 2.6-4.7 5 2.5.2 4.9-2.6 4.7-5Z"/></svg>
+            <span>Download on the <strong>App Store</strong></span>
+          </a>
+          <a class="button outline" href="timer/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg>
+            Try online timer
+          </a>
+        </div>
+        <p class="platforms">Free for iPhone, iPad, and Apple Watch</p>
+      </div>
+      <div class="devices" role="img" aria-label="Yoga Bell on iPhone and Apple Watch. Both examples show 14 seconds left in the first of eight holds.">
+        <div class="phone">
+          <div class="display">
+            <div class="status">9:41 <i></i>
+              <svg viewBox="0 0 54 12" aria-hidden="true" fill="white">
+                <path d="M0 11V8h3v3zm4 0V6h3v5zm4 0V4h3v7zm4 0V2h3v9zM18 4q7-7 14 0l-1.7 1.6q-5.3-5-10.6 0zm2.7 2.6q4.3-4.4 8.6 0l-1.6 1.6q-2.7-2.6-5.4 0zm2.7 2.6q1.6-1.7 3.2 0L25 11z"/>
+                <rect x="35" y="2" width="16" height="8" rx="2" stroke="white" fill="none"/>
+                <rect x="36.5" y="3.5" width="13" height="5" rx="1"/><path d="M52 4.5h1.5v3H52z"/>
+              </svg>
+            </div>
+            Interval
+            <div class="dial">0:14</div>
+            <small>Set 1 of 8</small>
+            <div class="mock-actions"><span>■ &nbsp;Stop</span><span>Ⅱ &nbsp;Pause</span></div>
+          </div>
+        </div>
+        <div class="watch">
+          <div class="case">
+            <div class="display">
+              <b>01:32</b>Interval
+              <div class="dial">0:14</div>
+              <small>1 / 8</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<section class="cycle" id="how" aria-label="How it works">
+  <div class="wrap steps">
+    <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11"/><path d="M13 3h6m-3 0v4m9-1 2 2m-11 5v5l4 2"/></svg>
+      <div><h2>Hold for 30 seconds</h2><p>Settle into your stretch.</p></div>
+    </div>
+    <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 26q3 6 6 0M16 3v3m-8 9a8 8 0 1 1 16 0q0 4 3 7H5q3-3 3-7ZM3 12q0-4 4-7m22 7q0-4-4-7"/></svg>
+      <div><h2>Switch in 5 seconds</h2><button class="listen" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-10v6"/></svg>Hear the bell</button>
+        <noscript>The bell cues your switch.</noscript>
+      </div>
+    </div>
+    <div>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16v-2a6 6 0 0 1 6-6h17m-5-5 5 5-5 5m6 3v2a6 6 0 0 1-6 6H5m5 5-5-5 5-5"/></svg>
+      <div><h2>Repeat automatically</h2><p>A click starts the next hold.</p></div>
+    </div>
   </div>
-
-  <h2>Questions</h2>
-
-  <h3>I don't hear the bell</h3>
-  <p>Yoga Bell plays through the media volume, not the ringer volume. Turn the volume up with the side buttons while a
+  <p class="wrap" id="sound-error" role="status"></p>
+</section>
+<section class="wrap story" aria-labelledby="practice">
+  <div>
+    <p class="eyebrow">Your practice</p>
+    <h2 id="practice">From quick stretches<br>to <em>longer holds.</em></h2>
+  </div>
+  <div>
+    <p>Want equal time on both sides? Try <a href="timer/?sets=2">two 30-second holds</a> with a 5-second break. One hold counts as one set.</p>
+    <p>For a slower practice, open the <a href="timer/?preset=yin">yin yoga timer</a>. It gives you 3 minutes in each pose and 10 seconds to move into the next one.</p>
+  </div>
+</section>
+<section class="app" aria-labelledby="download">
+  <div class="wrap">
+    <h2 id="download">Leave the screen behind.</h2>
+    <p>Lock your iPhone and listen for the bell over your playlist. On Apple Watch, feel a tap on your wrist, even without your phone nearby.</p>
+    <a class="button" href="https://apps.apple.com/us/app/yoga-bell-yin-stretch-timer/id6840667665">Get Yoga Bell on the App Store ↗</a>
+    <p class="platforms">iOS 27, iPadOS 27, or watchOS 10 and later</p>
+  </div>
+</section>
+<section id="support" class="wrap support" aria-labelledby="help">
+  <h2 id="help">App support</h2>
+  <p>Questions or feedback? Email <a href="mailto:support@gladkov.io">support@gladkov.io</a>. For bugs, include your device, OS version, and Yoga Bell version (Settings → General → iPhone Storage → Yoga Bell).</p>
+  <p><a href="privacy/">Privacy Policy</a> · <a href="ru/" lang="ru">Поддержка на русском</a></p>
+  <details>
+    <summary>I don't hear the bell</summary>
+    <p>Yoga Bell plays through the media volume, not the ringer volume. Turn the volume up with the side buttons while a
     session is running. The bell plays in silent mode too. If headphones are connected, the sound goes to them.</p>
-
-  <h3>Will my music stop?</h3>
-  <p>No. Yoga Bell plays over music, podcasts and videos. With “Duck music” on, other audio is quieter only for the
+  </details>
+  <details>
+    <summary>Will my music stop?</summary>
+    <p>No. Yoga Bell plays over music, podcasts and videos. With “Duck music” on, other audio is quieter only for the
     moment of the bell. You can turn it off in Sounds.</p>
-
-  <h3>Does it work with the screen locked?</h3>
-  <p>Yes. Start a session and lock the phone: the bells keep ringing on time, even in silent
+  </details>
+  <details>
+    <summary>Does it work with the screen locked?</summary>
+    <p>Yes. Start a session and lock the phone: the bells keep ringing on time, even in silent
     mode. A phone call or Siri pauses the session. A card on the Lock Screen and in the Dynamic Island shows the session
     time and a Stop button.</p>
-
-  <h3>A call came in and the timer stopped</h3>
-  <p>A phone call or Siri pauses the session so that you don't lose your place. Tap Resume when you are back.</p>
-
-  <h3>Can I use it over a class video on iPad?</h3>
-  <p>Yes. Open Yoga Bell in a small window or in Slide Over on top of the video. The video keeps playing, the bell
+  </details>
+  <details>
+    <summary>A call came in and the timer stopped</summary>
+    <p>A phone call or Siri pauses the session so that you don't lose your place. Tap Resume when you are back.</p>
+  </details>
+  <details>
+    <summary>Can I use it over a class video on iPad?</summary>
+    <p>Yes. Open Yoga Bell in a small window or in Slide Over on top of the video. The video keeps playing, the bell
     rings over it and the countdown stays in the corner.</p>
-
-  <h3>How does the Apple Watch app work?</h3>
-  <p>It is a standalone app: set up and run a session on the watch without your iPhone nearby. The watch taps your
+  </details>
+  <details>
+    <summary>How does the Apple Watch app work?</summary>
+    <p>It is a standalone app: set up and run a session on the watch without your iPhone nearby. The watch taps your
     wrist and plays the bell. Settings sync between iPhone and Apple Watch. watchOS limits a session to one hour; after
     that Yoga Bell pauses with a tap, and Resume continues for another hour.</p>
-
-  <h3>My workouts don't appear in Health</h3>
-  <p>Turn on “Save to Apple Health” on the main screen (on Apple Watch — “Apple Health” at the end of the settings) and
+  </details>
+  <details>
+    <summary>My workouts don't appear in Health</summary>
+    <p>Turn on “Save to Apple Health” on the main screen (on Apple Watch — “Apple Health” at the end of the settings) and
     allow access in Settings → Privacy &amp; Security → Health → Yoga Bell. Workouts shorter than a minute are not
     saved. A workout run on the watch is saved from the watch, so turn the switch on there too.</p>
-
-  <h3>What data does the app collect?</h3>
-  <p>No account and no personal data. Only anonymous usage statistics. See the <a href="privacy/">Privacy Policy</a>.</p>
-
-  <footer>© 2026 Artem Gladkov</footer>
-</main>
+  </details>
+  <details>
+    <summary>What data does the app collect?</summary>
+    <p>No account and no personal data. Only anonymous usage statistics. See the <a href="privacy/">Privacy Policy</a>.</p>
+  </details>
+</section>
+<footer class="wrap">
+  <span>© 2026 Artem Gladkov</span>
+  <a href="timer/">Online timer</a>
+  <a href="privacy/">Privacy Policy</a>
+  <a href="ru/" lang="ru">По-русски</a>
+</footer>
 </body>
 </html>

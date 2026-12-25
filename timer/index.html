@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Online Stretch Timer With Rest | Yoga Bell</title>
+  <meta name="description" content="Start a repeating stretch timer with a 30-second hold and 5 seconds to switch sides. Customize your intervals or try 3-minute yin yoga holds. No sign-up.">
+  <link rel="canonical" href="https://yogabell.app/timer/">
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../product.css">
+  <link rel="stylesheet" href="timer.css">
+  <script type="module" src="timer.js"></script>
+</head>
+<body>
+<div class="landscape">
+  <header class="wrap bar">
+    <a class="brand" href="../"><img src="../icon.svg" width="40" height="40" alt="">Yoga Bell</a>
+    <nav aria-label="Main">
+      <a class="wide" href="../#how">How it works</a>
+      <a href="../#support">Support</a>
+      <a href="../ru/" lang="ru" aria-label="Поддержка на русском">RU</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <h1>Online stretch timer</h1>
+    <noscript>Enable JavaScript to run the timer or <a href="https://apps.apple.com/us/app/yoga-bell-yin-stretch-timer/id6840667665">download Yoga Bell</a>.</noscript>
+    <form id="timer" autocomplete="off">
+      <div class="clock">
+        <div class="face">
+          <svg aria-hidden="true" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="95"/>
+            <circle cx="100" cy="100" r="95" pathLength="1" id="progress"/>
+          </svg>
+          <div id="phase">Ready</div>
+          <div id="time" role="timer" aria-label="Time remaining">0:30</div>
+          <span id="announcement" role="status" aria-atomic="true"></span>
+          <p id="count">Set 1 · Repeat</p>
+        </div>
+        <div class="controls">
+          <button class="button" type="submit" id="action" disabled>Start</button>
+          <button class="button outline" type="reset" id="reset" disabled>Reset</button>
+        </div>
+      </div>
+      <div class="settings">
+        <fieldset>
+          <legend>Choose a preset</legend>
+          <div class="presets">
+            <button type="button" id="stretch" aria-pressed="true">Stretch<span>30s / 5s</span></button>
+            <button type="button" id="yin" aria-pressed="false">Yin yoga<span>3m / 10s</span></button>
+          </div>
+          <div class="row">
+            <label for="hold">Hold <small>seconds</small></label>
+            <button type="button" aria-label="Decrease hold by 5 seconds" data-step="-1">−</button>
+            <input id="hold" type="number" inputmode="numeric" min="5" max="600" step="5" value="30" required>
+            <button type="button" aria-label="Increase hold by 5 seconds" data-step="1">+</button>
+          </div>
+          <div class="row">
+            <label for="rest">Switch <small>seconds</small></label>
+            <button type="button" aria-label="Decrease switch by 1 second" data-step="-1">−</button>
+            <input id="rest" type="number" inputmode="numeric" min="0" max="30" step="1" value="5" required>
+            <button type="button" aria-label="Increase switch by 1 second" data-step="1">+</button>
+          </div>
+          <div class="row">
+            <label for="sets">Sets</label>
+            <select id="sets"><option value="0">Until reset</option></select>
+          </div>
+        </fieldset>
+        <div class="sound">
+          <label><input id="audio" type="checkbox" checked> Sound</label>
+          <button class="listen" type="button" hidden>Test bell</button>
+        </div>
+        <p id="sound-error" role="status"></p>
+        <p id="hint">One hold counts as one set.</p>
+      </div>
+    </form>
+    <p class="notice"><strong>Keep this tab visible and your screen unlocked.</strong> Your browser may silence bells in the background.</p>
+  </main>
+</div>
+<section class="wrap tips" aria-labelledby="tips">
+  <h2 id="tips">Timing your stretches</h2>
+  <p>Start your playlist, test the bell, then press Start. A click begins a hold. At the bell, switch sides. The next hold starts automatically. Set Switch to zero for back-to-back holds with just a click between them.</p>
+  <p>Try 30 seconds per side with 5 seconds to switch. Choose two sets for one pair, or “Until reset” to keep going. For yin yoga, the second preset gives you a 3-minute hold and a 10-second transition.</p>
+  <h2>Want to lock your screen?</h2>
+  <p>The <a href="https://apps.apple.com/us/app/yoga-bell-yin-stretch-timer/id6840667665">Yoga Bell app for iPhone and iPad</a> plays cues over your music with the screen locked. On Apple Watch, you can also feel each change on your wrist.</p>
+</section>
+<footer class="wrap">
+  <span>© 2026 Artem Gladkov</span>
+  <a href="../">Yoga Bell</a>
+  <a href="../privacy/">Privacy Policy</a>
+  <a href="../ru/" lang="ru">По-русски</a>
+</footer>
+</body>
+</html>
