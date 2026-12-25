@@ -120,6 +120,7 @@ form.addEventListener('submit', event => {
   } else {
     previous = null;
     startedAt = now;
+    document.dispatchEvent(new Event('timer-started'));
   }
   changeState('running');
   tick(now);

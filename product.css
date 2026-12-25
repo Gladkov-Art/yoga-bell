@@ -138,3 +138,19 @@ footer span { margin-right: auto }
   .hero h1 { font-size: min(13.5vw, 4rem) }
   .steps > div > svg { flex: none }
 }
+
+.consent {
+  display: flex; align-items: center; justify-content: center; gap: 8px 20px;
+  padding: 8px 16px; border-radius: 16px; font-size: .94rem;
+  background: #fffdf7; border: 1px solid var(--line); color: var(--ink);
+}
+.consent div { display: flex; gap: 8px }
+.consent button {
+  min-height: 44px; padding: 6px 16px; border-radius: 12px;
+  border: 1px solid var(--green); color: var(--ink); background: transparent;
+}
+.consent button:hover { background: #e4f2e6 }
+#analytics-settings { min-height: 44px; padding: 0; background: none; border: 0; text-decoration: underline }
+@media (max-width: 760px) {
+  .consent { flex-direction: column; font-size: .87rem; text-align: center; padding: 12px }
+}
